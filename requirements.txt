@@ -1,0 +1,9 @@
+opencv-python
+numpy
+pillow
+mss
+websockets
+faster-whisper
+sounddevice
+rapidfuzz
+vosk
